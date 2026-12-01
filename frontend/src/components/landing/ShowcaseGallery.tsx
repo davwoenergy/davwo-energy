@@ -18,7 +18,7 @@ export function ShowcaseGallery({ onJoinMarketplace }: { onJoinMarketplace: () =
     },
     {
       id: 2,
-      image: "/landing/davwo_user_yellow_headwrap_1790535637382.jpg",
+      image: "/landing/davwo_user_amina_microgrid.jpg",
       tag: "Community Microgrid Leader",
       name: "Amina Diallo",
       location: "Atlanta, GA",
