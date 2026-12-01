@@ -8,7 +8,7 @@ import { ArrowRight, Smartphone, Sparkles, ShieldCheck, Activity, Globe2, Sun, t
  *   mission-lagos.jpg          Ninthgrid, Lagos, Nigeria
  *   mobile-first-portrait.jpg  Adeniji Abdullahi A (@akinggraphic)
  *   ani-intelligence.jpg       ThisisEngineering
- *   vision-europe.jpg          Markus Spiske, Middle Franconia, Germany */
+ *   vision-europe-village.jpg  AI-generated for DAVWO (replaces a close-up of two installer hands) */
 
 interface Panel {
   label: string;
@@ -141,7 +141,7 @@ function VisionCard({ onCta }: { onCta: () => void }) {
   return (
     <div className="grid lg:grid-cols-5 overflow-hidden rounded-[28px] sm:rounded-[32px] bg-[#0c132b] text-white shadow-md border border-black/5">
       <div className="relative lg:col-span-2 min-h-[260px] sm:min-h-[320px]">
-        <img src="/landing/mission/vision-europe.jpg" alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
+        <img src="/landing/mission/vision-europe-village.jpg" alt="Solar-roofed homes and wind turbines in a European village" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-transparent via-transparent to-[#0c132b]/70 pointer-events-none" />
         <div className="absolute left-5 bottom-5 sm:left-7 sm:bottom-7 inline-flex items-center gap-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 px-3 py-1 text-[11px] sm:text-xs font-semibold uppercase tracking-wider">
           <Globe2 className="w-3.5 h-3.5" /> Our vision
